@@ -347,528 +347,461 @@
     "category": "movie",
     "description": "cinema ticket",
     "is_income": false,
-    "is_income": false,
-    "date": "2025-05-23",
-    "id": 44
+    "date": "2025-05-23"
   },
   {
     "amount": 120,
     "category": "electronics",
     "description": "bought headphones",
     "is_income": false,
-    "date": "2025-05-24",
-    "id": 45
+    "date": "2025-05-24"
   },
   {
     "amount": 250,
     "category": "side job",
     "description": "side job payment",
     "is_income": true,
-    "date": "2025-05-25",
-    "id": 46
+    "date": "2025-05-25"
   },
   {
     "amount": 40,
     "category": "groceries",
     "description": "midweek groceries",
     "is_income": false,
-    "date": "2025-05-26",
-    "id": 47
+    "date": "2025-05-26"
   },
   {
     "amount": 60,
     "category": "pet",
     "description": "vet visit",
     "is_income": false,
-    "date": "2025-05-27",
-    "id": 48
+    "date": "2025-05-27"
   },
   {
     "amount": 80,
     "category": "bonus",
     "description": "project bonus",
     "is_income": true,
-    "date": "2025-05-28",
-    "id": 49
+    "date": "2025-05-28"
   },
   {
     "amount": 35,
     "category": "movie",
     "description": "cinema ticket",
     "is_income": false,
-    "date": "2025-05-29",
-    "id": 50
+    "date": "2025-05-29"
   },
   {
     "amount": 20,
     "category": "snack",
     "description": "bought snacks",
     "is_income": false,
-    "date": "2025-05-30",
-    "id": 51
+    "date": "2025-05-30"
   },
   {
     "amount": 500,
     "category": "salary",
     "description": "monthly salary",
     "is_income": true,
-    "date": "2025-05-31",
-    "id": 52
+    "date": "2025-05-31"
   },
   {
     "amount": 25,
     "category": "meal",
     "description": "lunch with friends",
     "is_income": false,
-    "date": "2025-06-01",
-    "id": 53
+    "date": "2025-06-01"
   },
   {
     "amount": 10,
     "category": "coffee",
     "description": "morning coffee",
     "is_income": false,
-    "date": "2025-06-02",
-    "id": 54
+    "date": "2025-06-02"
   },
   {
     "amount": 60,
     "category": "clothes",
     "description": "bought a jacket",
     "is_income": false,
-    "date": "2025-06-03",
-    "id": 55
+    "date": "2025-06-03"
   },
   {
     "amount": 100,
     "category": "gift",
     "description": "received a gift",
     "is_income": true,
-    "date": "2025-06-04",
-    "id": 56
+    "date": "2025-06-04"
   },
   {
     "amount": 30,
     "category": "subscription",
     "description": "monthly subscription",
     "is_income": false,
-    "date": "2025-06-05",
-    "id": 57
+    "date": "2025-06-05"
   },
   {
     "amount": 25,
     "category": "dinner",
     "description": "dinner with family",
     "is_income": false,
-    "date": "2025-06-06",
-    "id": 58
+    "date": "2025-06-06"
   },
   {
     "amount": 15,
     "category": "coffee",
     "description": "evening coffee",
     "is_income": false,
-    "date": "2025-06-07",
-    "id": 59
+    "date": "2025-06-07"
   },
   {
     "amount": 120,
     "category": "electronics",
     "description": "bought headphones",
     "is_income": false,
-    "date": "2025-06-08",
-    "id": 60
+    "date": "2025-06-08"
   },
   {
     "amount": 250,
     "category": "side job",
     "description": "side job payment",
     "is_income": true,
-    "date": "2025-06-09",
-    "id": 61
+    "date": "2025-06-09"
   },
   {
     "amount": 40,
     "category": "groceries",
     "description": "midweek groceries",
     "is_income": false,
-    "date": "2025-06-10",
-    "id": 62
+    "date": "2025-06-10"
   },
   {
     "amount": 60,
     "category": "pet",
     "description": "vet visit",
     "is_income": false,
-    "date": "2025-06-11",
-    "id": 63
+    "date": "2025-06-11"
   },
   {
     "amount": 80,
     "category": "bonus",
     "description": "project bonus",
     "is_income": true,
-    "date": "2025-06-12",
-    "id": 64
+    "date": "2025-06-12"
   },
   {
     "amount": 35,
     "category": "movie",
     "description": "cinema ticket",
     "is_income": false,
-    "date": "2025-06-13",
-    "id": 65
+    "date": "2025-06-13"
   },
   {
     "amount": 20,
     "category": "snack",
     "description": "bought snacks",
     "is_income": false,
-    "date": "2025-06-14",
-    "id": 66
+    "date": "2025-06-14"
   },
   {
     "amount": 500,
     "category": "salary",
     "description": "monthly salary",
     "is_income": true,
-    "date": "2025-06-15",
-    "id": 67
+    "date": "2025-06-15"
   },
   {
     "amount": 25,
     "category": "meal",
     "description": "lunch with friends",
     "is_income": false,
-    "date": "2025-06-16",
-    "id": 68
+    "date": "2025-06-16"
   },
   {
     "amount": 10,
     "category": "coffee",
     "description": "morning coffee",
     "is_income": false,
-    "date": "2025-06-17",
-    "id": 69
+    "date": "2025-06-17"
   },
   {
     "amount": 60,
     "category": "clothes",
     "description": "bought a jacket",
     "is_income": false,
-    "date": "2025-06-18",
-    "id": 70
+    "date": "2025-06-18"
   },
   {
     "amount": 100,
     "category": "gift",
     "description": "received a gift",
     "is_income": true,
-    "date": "2025-06-19",
-    "id": 71
+    "date": "2025-06-19"
   },
   {
     "amount": 30,
     "category": "subscription",
     "description": "monthly subscription",
     "is_income": false,
-    "date": "2025-06-20",
-    "id": 72
+    "date": "2025-06-20"
   },
   {
     "amount": 25,
     "category": "dinner",
     "description": "dinner with family",
     "is_income": false,
-    "date": "2025-06-21",
-    "id": 73
+    "date": "2025-06-21"
   },
   {
     "amount": 15,
     "category": "coffee",
     "description": "evening coffee",
     "is_income": false,
-    "date": "2025-06-22",
-    "id": 74
+    "date": "2025-06-22"
   },
   {
     "amount": 120,
     "category": "electronics",
     "description": "bought headphones",
     "is_income": false,
-    "date": "2025-06-23",
-    "id": 75
+    "date": "2025-06-23"
   },
   {
     "amount": 250,
     "category": "side job",
     "description": "side job payment",
     "is_income": true,
-    "date": "2025-06-24",
-    "id": 76
+    "date": "2025-06-24"
   },
   {
     "amount": 40,
     "category": "groceries",
     "description": "midweek groceries",
     "is_income": false,
-    "date": "2025-06-25",
-    "id": 77
+    "date": "2025-06-25"
   },
   {
     "amount": 60,
     "category": "pet",
     "description": "vet visit",
     "is_income": false,
-    "date": "2025-06-26",
-    "id": 78
+    "date": "2025-06-26"
   },
   {
     "amount": 80,
     "category": "bonus",
     "description": "project bonus",
     "is_income": true,
-    "date": "2025-06-27",
-    "id": 79
+    "date": "2025-06-27"
   },
   {
     "amount": 35,
     "category": "movie",
     "description": "cinema ticket",
     "is_income": false,
-    "date": "2025-06-28",
-    "id": 80
+    "date": "2025-06-28"
   },
   {
     "amount": 20,
     "category": "snack",
     "description": "bought snacks",
     "is_income": false,
-    "date": "2025-06-29",
-    "id": 81
+    "date": "2025-06-29"
   },
   {
     "amount": 500,
     "category": "salary",
     "description": "monthly salary",
     "is_income": true,
-    "date": "2025-06-30",
-    "id": 82
+    "date": "2025-06-30"
   },
   {
     "amount": 25,
     "category": "meal",
     "description": "lunch with friends",
     "is_income": false,
-    "date": "2025-07-01",
-    "id": 83
+    "date": "2025-07-01"
   },
   {
     "amount": 10,
     "category": "coffee",
     "description": "morning coffee",
     "is_income": false,
-    "date": "2025-07-02",
-    "id": 84
+    "date": "2025-07-02"
   },
   {
     "amount": 60,
     "category": "clothes",
     "description": "bought a jacket",
     "is_income": false,
-    "date": "2025-07-03",
-    "id": 85
+    "date": "2025-07-03"
   },
   {
     "amount": 100,
     "category": "gift",
     "description": "received a gift",
     "is_income": true,
-    "date": "2025-07-04",
-    "id": 86
+    "date": "2025-07-04"
   },
   {
     "amount": 30,
     "category": "subscription",
     "description": "monthly subscription",
     "is_income": false,
-    "date": "2025-07-05",
-    "id": 87
+    "date": "2025-07-05"
   },
   {
     "amount": 25,
     "category": "dinner",
     "description": "dinner with family",
     "is_income": false,
-    "date": "2025-07-06",
-    "id": 88
+    "date": "2025-07-06"
   },
   {
     "amount": 15,
     "category": "coffee",
     "description": "evening coffee",
     "is_income": false,
-    "date": "2025-07-07",
-    "id": 89
+    "date": "2025-07-07"
   },
   {
     "amount": 120,
     "category": "electronics",
     "description": "bought headphones",
     "is_income": false,
-    "date": "2025-07-08",
-    "id": 90
+    "date": "2025-07-08"
   },
   {
     "amount": 250,
     "category": "side job",
     "description": "side job payment",
     "is_income": true,
-    "date": "2025-07-09",
-    "id": 91
+    "date": "2025-07-09"
   },
   {
     "amount": 40,
     "category": "groceries",
     "description": "midweek groceries",
     "is_income": false,
-    "date": "2025-07-10",
-    "id": 92
+    "date": "2025-07-10"
   },
   {
     "amount": 60,
     "category": "pet",
     "description": "vet visit",
     "is_income": false,
-    "date": "2025-07-11",
-    "id": 93
+    "date": "2025-07-11"
   },
   {
     "amount": 80,
     "category": "bonus",
     "description": "project bonus",
     "is_income": true,
-    "date": "2025-07-12",
-    "id": 94
+    "date": "2025-07-12"
   },
   {
     "amount": 35,
     "category": "movie",
     "description": "cinema ticket",
     "is_income": false,
-    "date": "2025-07-13",
-    "id": 95
+    "date": "2025-07-13"
   },
   {
     "amount": 20,
     "category": "snack",
     "description": "bought snacks",
     "is_income": false,
-    "date": "2025-07-14",
-    "id": 96
+    "date": "2025-07-14"
   },
   {
     "amount": 500,
     "category": "salary",
     "description": "monthly salary",
     "is_income": true,
-    "date": "2025-07-15",
-    "id": 97
+    "date": "2025-07-15"
   },
   {
     "amount": 25,
     "category": "meal",
     "description": "lunch with friends",
     "is_income": false,
-    "date": "2025-07-16",
-    "id": 98
+    "date": "2025-07-16"
   },
   {
     "amount": 10,
     "category": "coffee",
     "description": "morning coffee",
     "is_income": false,
-    "date": "2025-07-17",
-    "id": 99
+    "date": "2025-07-17"
   },
   {
     "amount": 60,
     "category": "clothes",
     "description": "bought a jacket",
     "is_income": false,
-    "date": "2025-07-18",
-    "id": 100
+    "date": "2025-07-18"
   },
   {
     "amount": 100,
     "category": "gift",
     "description": "received a gift",
     "is_income": true,
-    "date": "2025-07-19",
-    "id": 101
+    "date": "2025-07-19"
   },
   {
     "amount": 30,
     "category": "subscription",
     "description": "monthly subscription",
     "is_income": false,
-    "date": "2025-07-20",
-    "id": 102
+    "date": "2025-07-20"
   },
   {
     "amount": 25,
     "category": "dinner",
     "description": "dinner with family",
     "is_income": false,
-    "date": "2025-07-21",
-    "id": 103
+    "date": "2025-07-21"
   },
   {
     "amount": 15,
     "category": "coffee",
     "description": "evening coffee",
     "is_income": false,
-    "date": "2025-07-22",
-    "id": 104
+    "date": "2025-07-22"
   },
   {
     "amount": 120,
     "category": "electronics",
     "description": "bought headphones",
     "is_income": false,
-    "date": "2025-07-23",
-    "id": 105
+    "date": "2025-07-23"
   },
   {
     "amount": 250,
     "category": "side job",
     "description": "side job payment",
     "is_income": true,
-    "date": "2025-07-24",
-    "id": 106
+    "date": "2025-07-24"
   },
   {
     "amount": 40,
     "category": "groceries",
     "description": "midweek groceries",
     "is_income": false,
-    "date": "2025-07-25",
-    "id": 107
+    "date": "2025-07-25"
   },
   {
     "amount": 60,
     "category": "pet",
     "description": "vet visit",
     "is_income": false,
-    "date": "2025-07-26",
-    "id": 108
+    "date": "2025-07-26"
   },
   {
     "amount": 80,
     "category": "bonus",
     "description": "project bonus",
     "is_income": true,
-    "date": "2025-07-27",
-    "id": 109
+    "date": "2025-07-27"
   }
 ]
