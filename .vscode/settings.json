@@ -1,3 +1,10 @@
 {
-  "cSpell.words": ["autoflush", "sessionmaker"]
+  "cSpell.words": [
+    "autoflush",
+    "fastapi",
+    "pydantic",
+    "sessionmaker",
+    "sqlalchemy",
+    "uvicorn"
+  ]
 }
