@@ -62,11 +62,26 @@ def welcome_message():
 
 @app.post("/transaction/", response_model=TransactionModel)
 async def create_transaction(transaction: TransactionBase, db: db_dependency):
-    db_transaction = models.Transaction(**transaction.model_dump())
-    db.add(db_transaction)
-    db.commit()
-    db.refresh(db_transaction)
-    return db_transaction
+    try:
+        db_transaction = models.Transaction(**transaction.model_dump())
+        db.add(db_transaction)
+        db.commit()
+        db.refresh(db_transaction)
+        return db_transaction
+    except Exception as e:
+        raise HTTPException(status_code=404, detail=f"Create failed: {str(e)}")
+
+@app.post("/transactionList/", response_model=List[TransactionModel])
+async def create_transaction_list(transactions: List[TransactionBase], db: db_dependency):
+    try:
+        db_transactions = [models.Transaction(**tx.model_dump()) for tx in transactions]
+        db.add_all(db_transactions)
+        db.commit()
+        for obj in db_transactions:
+            db.refresh(obj)
+        return db_transactions
+    except Exception as e:
+        raise HTTPException(status_code=404, detail=f"Batch create failed: {str(e)}")
 
 # ============================================================================================================
 
