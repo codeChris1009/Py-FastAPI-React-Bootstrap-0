@@ -1,5 +1,5 @@
 from fastapi import FastAPI, HTTPException, Depends
-from typing import Annotated
+from typing import Annotated, List
 from sqlalchemy.orm import Session
 from pydantic import BaseModel
 from database import SessionLocal, engine
@@ -56,6 +56,10 @@ def welcome_message():
     week = today.strftime("%A")
     return {"welcomeMessage": f"{week}, Happy Book, Code, Apple With Padi Pom ~"}
 
+
+
+# POST Create Transaction
+
 @app.post("/transactions/", response_model=TransactionModel)
 async def create_transaction(transaction: TransactionBase, db: db_dependency):
     db_transaction = models.Transaction(**transaction.model_dump())
@@ -64,3 +68,19 @@ async def create_transaction(transaction: TransactionBase, db: db_dependency):
     db.refresh(db_transaction)
     return db_transaction
 
+# ============================================================================================================
+
+# GET Read Transaction
+
+@app.get("/transactions/", response_model=List[TransactionModel])
+async def read_transactions(db: db_dependency, skip: int = 0, limit: int = 100):
+    transactions = db.query(models.Transaction).offset(skip).limit(limit).all()
+    return transactions
+
+# ============================================================================================================
+
+# ============================================================================================================
+
+# ============================================================================================================
+
+# ============================================================================================================
