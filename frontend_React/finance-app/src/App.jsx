@@ -62,7 +62,7 @@ const App = () => {
         <nav className="navbar navbar-dark bg-primary">
           <div className="container-fluid">
             <a className="navbar-brand" href="#">
-              Padi Finance App
+              {"Padi Finance App".toUpperCase()}
             </a>
           </div>
         </nav>
@@ -70,7 +70,7 @@ const App = () => {
           <form onSubmit={handleSubmit}>
             <div className="mb-3 mt-3">
               <label htmlFor="amount" className="form-label">
-                Amount
+                {"Amount".toUpperCase()}
               </label>
               <input
                 type="number"
@@ -83,7 +83,7 @@ const App = () => {
               />
 
               <label htmlFor="category" className="form-label mt-3">
-                Category
+                {"Category".toUpperCase()}
               </label>
               <input
                 type="text"
@@ -96,7 +96,7 @@ const App = () => {
               />
 
               <label htmlFor="description" className="form-label mt-3">
-                Description
+                {"Description".toUpperCase()}
               </label>
               <input
                 type="text"
@@ -117,12 +117,12 @@ const App = () => {
                   onChange={handleInputChange}
                 />
                 <label className="form-check-label" htmlFor="is_income">
-                  Is Income
+                  {"Is Income".toUpperCase()}
                 </label>
               </div>
 
               <label htmlFor="date" className="form-label mt-3">
-                Date
+                {"Date".toUpperCase()}
               </label>
               <input
                 type="date"
@@ -135,10 +135,35 @@ const App = () => {
               />
 
               <button type="submit" className="btn btn-primary mt-4">
-                Add Transaction
+                {"Add Transaction".toUpperCase()}
               </button>
             </div>
           </form>
+
+          <table className="table table-striped table-bordered table-hover">
+            <thead>
+              <tr>
+                <th>{"ID".toUpperCase()}</th>
+                <th>{"Amount".toUpperCase()}</th>
+                <th>{"Category".toUpperCase()}</th>
+                <th>{"Description".toUpperCase()}</th>
+                <th>{"Is Income".toUpperCase()}</th>
+                <th>{"Date".toUpperCase()} </th>
+              </tr>
+            </thead>
+            <tbody>
+              {transactions.map((tx) => (
+                <tr key={tx.id}>
+                  <td>{tx.id}</td>
+                  <td>{tx.amount}</td>
+                  <td>{tx.category}</td>
+                  <td>{tx.description}</td>
+                  <td>{tx.is_income ? "Yes" : "No"}</td>
+                  <td>{tx.date}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </div>
     </>
