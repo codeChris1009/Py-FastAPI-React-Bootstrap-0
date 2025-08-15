@@ -6,6 +6,8 @@ from database import SessionLocal, engine
 import models
 from fastapi.middleware.cors import CORSMiddleware
 
+from datetime import date
+
 app = FastAPI()
 
 origins = [
@@ -32,6 +34,7 @@ class TransactionModel(TransactionBase):
 
     class Config:
         orm_mode = True
+        from_attributes = True
 
 
 def get_db():
@@ -45,6 +48,14 @@ def get_db():
 db_dependency = Annotated[Session, Depends(get_db)]
 models.Base.metadata.create_all(bind=engine)
 
+
+# Welcome Message
+@app.get("/")
+def welcome_message():
+    today = date.today()
+    week = today.strftime("%A")
+    return {"welcomeMessage": f"{week}, Happy Book, Code, Apple With Padi Pom ~"}
+
 @app.post("/transactions/", response_model=TransactionModel)
 async def create_transaction(transaction: TransactionBase, db: db_dependency):
     db_transaction = models.Transaction(**transaction.model_dump())
@@ -52,3 +63,4 @@ async def create_transaction(transaction: TransactionBase, db: db_dependency):
     db.commit()
     db.refresh(db_transaction)
     return db_transaction
+
