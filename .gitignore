@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Environments
+.env
+.env.*
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Git
+.git/
+
+# Logs
+*.log
+
+# Others
+*.sqlite3
+*.db
+
+# Node
+node_modules/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Test
+*.pytest_cache/
+
+# Misc
+*.bak
+*.swp
+*.swo
+
