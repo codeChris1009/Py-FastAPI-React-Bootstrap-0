@@ -60,7 +60,7 @@ def welcome_message():
 
 # POST Create Transaction
 
-@app.post("/transactions/", response_model=TransactionModel)
+@app.post("/transaction/", response_model=TransactionModel)
 async def create_transaction(transaction: TransactionBase, db: db_dependency):
     db_transaction = models.Transaction(**transaction.model_dump())
     db.add(db_transaction)
